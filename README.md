@@ -18,7 +18,7 @@ This sample demonstrates how to work with filtering options in the Syncfusion [B
 - [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
 
 
-## How to Run the Project
+## How to run the project
 
 **Visual Studio 2026**
 
