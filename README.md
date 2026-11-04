@@ -14,25 +14,13 @@ This sample demonstrates how to work with filtering options in the Syncfusion [B
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
+- Visual Studio 2026 or Visual Studio Code
 - [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
 
-## Project Structure
-
-```
-├── App.razor
-├── _Imports.razor
-├── Program.cs
-├── TreeGridFilteringOptions.csproj
-├── Layout/               # MainLayout
-├── Pages/                # Home (TreeGrid filtering sample), NotFound
-├── Properties/           # launchSettings.json
-└── wwwroot/              # index.html, CSS styles, Bootstrap
-```
 
 ## How to Run the Project
 
-**Visual Studio 2022**
+**Visual Studio 2026**
 
 1. Clone or download this repository.
 2. Open the project file:
